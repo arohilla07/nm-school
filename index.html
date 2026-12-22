@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Neelesh Misra School of Creative Intelligence</title>
-<meta name="claude:search" content="Single-page website for the Neelesh Misra School of Creative Intelligence: storytelling programmes for schools and companies. It opens in the dark with questions people ask AI, and the visitor lights a lamp to enter a warm room. Then a film you scrub from data to story, a giraffe to colour, three lit doors that open, one illustrated road you walk from a boy's 4 am walk to school to this school, 179 lamps and a letter to Neelesh that works as the enquiry form.">
+<meta name="claude:search" content="Single-page website for the Neelesh Misra School of Creative Intelligence: storytelling programmes for schools and companies. It opens in the dark with questions people ask AI, and the visitor lights a lamp to enter a warm room. Then a film you scrub from data to story, a giraffe to colour, three lit doors that open, a family album of real photographs, 179 lamps and a letter to Neelesh that works as the enquiry form.">
 <meta name="description" content="Storytelling and creativity programmes with Neelesh Misra, customised for schools and companies: courses, workshops and talks for children, managers and CXOs.">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
@@ -283,110 +283,25 @@ html:not(.js) .leaf{display:none}
   .frame{min-height:27rem}
 }
 
-/* walk: one illustrated road */
-.walk{max-width:min(60rem,calc(60svh*2));margin:0 auto}
-.pano{position:relative;aspect-ratio:2/1;border-radius:22px;overflow:hidden;background:#0a0f24;box-shadow:var(--shadow);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;container-type:inline-size;isolation:isolate}
-.pano.drag{cursor:grabbing}
-.pano:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
-html:not(.js) .pano,html:not(.js) .years{display:none}
-.pano-art,.pano-art svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.pano-art text{font-family:var(--f-body,"Mukta",sans-serif)}
-.pano-art .hi{font-family:var(--f-hi)}
-.pano .hot{cursor:pointer;outline:none}
-.pano .ring{fill:none;stroke:#e0392f;stroke-width:2.4;stroke-dasharray:1 6;stroke-linecap:round;transform-box:fill-box;transform-origin:50% 50%;animation:w-ring 2.4s ease-in-out infinite}
-.pano .ring.pale{stroke:#ffd27a}
-.pano .off .ring{display:none}
-.pano::after{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit;box-shadow:inset 0 0 80px rgba(0,0,0,.17);pointer-events:none}
-.pano .hot:focus-visible .ring,.pano .hot:hover .ring{stroke-dasharray:none;stroke-width:3}
-.pano .hot.poked .ring{animation:w-poke .7s var(--ease)}
-@keyframes w-ring{0%,100%{transform:scale(.86) rotate(0);opacity:.95}50%{transform:scale(1.12) rotate(40deg);opacity:.55}}
-@keyframes w-poke{0%{transform:scale(1)}40%{transform:scale(1.7);opacity:0}100%{transform:scale(1);opacity:1}}
-.pano #w-who,.pano #w-wl,.pano #w-fore,.pano #w-sun,.pano #w-cl,.pano #w-birds{pointer-events:none}
-/* idle life */
-.pano .tw{animation:tw 2.4s ease-in-out infinite alternate}
-.pano .ff{animation:w-ff 3.4s ease-in-out infinite alternate}
-@keyframes w-ff{0%{opacity:0;transform:translate(0,0)}35%{opacity:1}100%{opacity:.15;transform:translate(9px,-12px)}}
-.pano .wv{animation:w-wv 3.2s ease-in-out infinite alternate}
-@keyframes w-wv{from{transform:translateX(-7px)}to{transform:translateX(7px)}}
-.pano .gull{animation:w-gull 16s linear infinite}
-@keyframes w-gull{from{transform:translate(-90px,14px)}to{transform:translate(560px,-34px)}}
-.pano .bird{animation:w-bird 27s linear infinite}
-@keyframes w-bird{from{transform:translate(-60px,24px)}to{transform:translate(880px,-40px)}}
-.pano .kite{transform-box:fill-box;transform-origin:0 100%;animation:w-kite 3.6s ease-in-out infinite alternate}
-@keyframes w-kite{from{transform:rotate(-7deg)}to{transform:rotate(8deg) translate(3px,-4px)}}
-.pano .flap{transform-box:fill-box;transform-origin:50% 100%;animation:w-flap .7s ease-in-out infinite alternate}
-@keyframes w-flap{from{transform:scaleY(1)}to{transform:scaleY(.45)}}
-.pano .sway{transform-box:fill-box;transform-origin:50% 100%;animation:w-sway 4.2s ease-in-out infinite alternate}
-@keyframes w-sway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
-.pano .flag{transform-box:fill-box;transform-origin:0 50%;animation:w-flag 1.5s ease-in-out infinite alternate}
-@keyframes w-flag{from{transform:skewY(-7deg) scaleX(1)}to{transform:skewY(7deg) scaleX(.9)}}
-.pano .smoke{transform-box:fill-box;transform-origin:50% 100%;animation:w-smoke 4s ease-out infinite}
-@keyframes w-smoke{from{transform:translateY(0) scale(.5);opacity:.55}to{transform:translateY(-26px) scale(1.5);opacity:0}}
-.pano .wave i,.pano .rw{transform-box:fill-box;transform-origin:0 100%;animation:w-rw 1.8s ease-out infinite}
-@keyframes w-rw{from{transform:scale(.4);opacity:.9}to{transform:scale(1.25);opacity:0}}
-/* the fossil draws itself */
-.pano .fr{stroke-dasharray:1;stroke-dashoffset:1}
-.pano .drawn .fr{animation:w-draw .7s var(--ease) forwards;animation-delay:calc(var(--i)*38ms)}
-@keyframes w-draw{to{stroke-dashoffset:0}}
-/* bells */
-.pano .bell{transform-box:fill-box;transform-origin:50% 0}
-.pano .bell.go{animation:w-bell 1.1s ease-in-out}
-@keyframes w-bell{0%,100%{transform:rotate(0)}15%{transform:rotate(24deg)}35%{transform:rotate(-20deg)}55%{transform:rotate(14deg)}75%{transform:rotate(-8deg)}}
-.pano .hopper{transform-box:fill-box;animation:w-nod 2.6s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-190ms)}
-@keyframes w-nod{from{transform:translateY(0)}to{transform:translateY(-1.6px)}}
-.pano .hop .hopper{animation:w-hop .55s ease-out 2;animation-delay:calc(var(--i)*26ms)}
-@keyframes w-hop{0%,100%{transform:translateY(0)}45%{transform:translateY(-9px)}}
-/* doors */
-.pano .hleaf{transform-box:fill-box;transform-origin:0 50%;transition:transform .7s var(--ease)}
-.pano .hdoor.open .leaf{transform:scaleX(.14)}
-.pano .dglow{opacity:0;transition:opacity .6s}
-.pano .hdoor.open .dglow{opacity:1}
-.pano .kid{opacity:0;transition:opacity .4s .25s,transform .9s .25s var(--ease)}
-.pano .hdoor.open .kid{opacity:1;transform:translate(31px,0)}
-.pano .hdoor.open .kid g{transform-box:fill-box;animation:w-hop .5s ease-out 1.1s 2}
-.pano .hdoor.open .kid g.hopit{animation:w-hop2 .5s ease-out 2}
-@keyframes w-hop2{0%,100%{transform:translateY(0)}45%{transform:translateY(-9px)}}
-/* talk at home */
-.pano .bub{transform-box:fill-box;transform-origin:50% 100%;opacity:0;animation:w-bub 5.4s ease-in-out infinite;animation-delay:calc(var(--i)*1.8s)}
-.pano .fast .bub{animation-duration:1.8s;animation-delay:calc(var(--i)*.6s)}
-@keyframes w-bub{0%{opacity:0;transform:translateY(8px) scale(.4)}10%,30%{opacity:1;transform:translateY(0) scale(1)}42%,100%{opacity:0;transform:translateY(-16px) scale(.9)}}
-/* paper, radio */
-.pano .paper{transform-box:fill-box;transform-origin:50% 100%}
-.pano .paper.go{animation:w-paper .9s var(--ease)}
-@keyframes w-paper{0%,100%{transform:none}30%{transform:rotate(-8deg) scale(1.25)}60%{transform:rotate(5deg) scale(1.2)}}
-/* lamps of the last scene */
-.pano .ln{opacity:0;transform-box:fill-box;transform-origin:50% 50%;transition:opacity .9s var(--ease);transition-delay:calc(var(--i)*220ms + 300ms)}
-.pano .lit .ln{opacity:1}
-.pano .lit .ln .halo{animation:w-flick 2.6s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-400ms);transform-box:fill-box;transform-origin:50% 50%}
-@keyframes w-flick{from{transform:scale(.9);opacity:.8}to{transform:scale(1.08);opacity:1}}
-
-/* real photographs, pinned on */
-.snap{position:absolute;z-index:3;top:9%;right:3.4%;width:16.5%;padding:.9cqw .9cqw 0;background:#fffdf7;border-radius:3px;box-shadow:0 10px 26px rgba(0,0,0,.34),0 0 0 1px rgba(0,0,0,.06);transform-origin:86% 0;transform:rotate(var(--rot,4deg)) translateY(-160%);opacity:0;visibility:hidden;transition:transform .7s var(--ease),opacity .35s,visibility 0s .7s,width .5s var(--ease);cursor:zoom-in;text-align:center}
-.snap::before{content:"";position:absolute;top:-.9cqw;left:50%;width:22%;height:1.9cqw;min-height:9px;transform:translateX(-50%) rotate(-3deg);background:rgba(255,226,160,.86);box-shadow:0 1px 2px rgba(0,0,0,.18)}
-.snap img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-.snap span{display:block;font-family:var(--f-disp);font-style:italic;color:#3b3833;line-height:1.2;font-size:0;height:1.8cqw;overflow:hidden;transition:font-size .4s var(--ease),height .4s var(--ease)}
-.snap.on{opacity:1;visibility:visible;transform:rotate(var(--rot,4deg));transition:transform .9s cubic-bezier(.3,1.5,.5,1) .5s,opacity .4s .5s,visibility 0s .5s,width .5s var(--ease)}
-.snap.big{width:44%;cursor:zoom-out;transform:rotate(-1.5deg)}
-.snap.big span{font-size:max(.78rem,1.5cqw);height:auto;padding:.5em 0 .6em}
-@media (hover:hover){.snap.on:hover{width:44%;transform:rotate(-1.5deg)}.snap.on:hover span{font-size:max(.78rem,1.5cqw);height:auto;padding:.5em 0 .6em}}
-
-.say,.w-hint{position:absolute;z-index:4;left:4%;right:4%;width:fit-content;bottom:5%;transform:translateY(10px);margin:0 auto;padding:.42rem 1.05rem;border-radius:999px;background:rgba(18,16,14,.84);color:#fff;font-size:.98rem;line-height:1.3;text-align:center;max-width:92%;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s var(--ease);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);text-wrap:balance}
-.say.on{opacity:1;transform:none}
-.w-hint{background:rgba(255,253,247,.9);color:#161616;font-size:.9rem;white-space:nowrap;opacity:1;transform:none;animation:w-hint 2.2s ease-in-out infinite}
-.w-hint i{font-style:normal;display:inline-block;margin-right:.3em;color:#d41f26;font-weight:700}
-.pano.touched .w-hint{opacity:0;animation:none}
-@keyframes w-hint{50%{transform:translateY(-4px)}}
-.w-nav{position:absolute;z-index:4;top:50%;width:2.9rem;height:2.9rem;margin-top:-1.45rem;border-radius:50%;display:grid;place-items:center;background:rgba(255,253,247,.9);color:#161616;font-size:1.2rem;box-shadow:0 4px 14px rgba(0,0,0,.22);transition:background .25s,color .25s,transform .25s var(--ease),opacity .3s}
-.w-nav.prev{left:.8rem}.w-nav.next{right:.8rem}
-.w-nav:hover{background:#d41f26;color:#fff;transform:scale(1.08)}
-.w-nav[disabled]{opacity:0;pointer-events:none}
-.w-nav.next:not([disabled]){animation:w-nudge 2.4s ease-in-out infinite}
-.pano.touched .w-nav.next{animation:none}
-@keyframes w-nudge{50%{transform:translateX(4px)}}
-
-.caps{display:grid;justify-items:center;margin-top:1.6rem}
-.cap{grid-area:1/1;display:grid;justify-items:center;align-content:start;gap:.5rem;max-width:34rem;text-align:center;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .4s var(--ease),transform .4s var(--ease),visibility 0s .4s}
-.cap.on{opacity:1;visibility:visible;transform:none;transition:opacity .6s var(--ease) .15s,transform .6s var(--ease) .15s,visibility 0s}
+/* walk: the family album, real photographs only */
+.reel{position:relative;display:flex;align-items:center;gap:clamp(.5rem,2vw,1.5rem);margin-inline:calc(50% - 50vw);padding:1.4rem calc(50vw - var(--pw)/2) 2.4rem;--pw:min(35rem,78vw,64svh);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;cursor:grab}
+.reel::-webkit-scrollbar{display:none}
+.reel.drag{scroll-snap-type:none;cursor:grabbing}
+.reel:focus-visible{outline:none}
+.reel:focus-visible .print.on{outline:3px solid var(--accent);outline-offset:4px}
+html:not(.js) .reel{padding-inline:var(--gut)}
+html:not(.js) .reel-nav{display:none}
+.print{flex:0 0 auto;width:var(--pw);margin:0;scroll-snap-align:center;background:#fffdf7;padding:.6rem .6rem 0;border-radius:3px;box-shadow:0 1px 2px rgba(0,0,0,.14),0 22px 44px -20px rgba(0,0,0,.5);transform:rotate(var(--tilt,0deg)) scale(.88);opacity:.5;filter:saturate(.5);transition:transform .6s var(--ease),opacity .6s var(--ease),filter .6s var(--ease);cursor:pointer}
+.print.on,html:not(.js) .print{transform:none;opacity:1;filter:none;cursor:inherit}
+.print img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;background:#e9e4d8}
+.print figcaption{font-size:.7rem;letter-spacing:.03em;line-height:1.25;color:#77716a;text-align:right;padding:.42rem .1rem .5rem;min-height:1.8rem}
+.reel-nav{display:flex;align-items:flex-start;justify-content:center;gap:clamp(.4rem,2vw,1.4rem);max-width:52rem;margin:0 auto}
+.w-nav{flex:0 0 auto;width:2.9rem;height:2.9rem;margin-top:-.3rem;border-radius:50%;display:grid;place-items:center;border:1px solid color-mix(in srgb,currentColor 28%,transparent);font-size:1.15rem;transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease),opacity .3s}
+.w-nav:hover{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);transform:scale(1.06)}
+.w-nav[disabled]{opacity:.25;pointer-events:none}
+.caps{display:grid;justify-items:center;margin-top:1.5rem}
+.cap{grid-area:1/1;display:grid;justify-items:center;align-content:start;gap:.5rem;max-width:34rem;text-align:center;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .35s var(--ease),transform .35s var(--ease),visibility 0s .35s}
+.cap.on{opacity:1;visibility:visible;transform:none;transition:opacity .5s var(--ease) .1s,transform .5s var(--ease) .1s,visibility 0s}
 html:not(.js) .cap{grid-area:auto;opacity:1;visibility:visible;transform:none;margin-bottom:2rem}
 .yr{font-family:var(--f-disp);font-size:clamp(2.2rem,5vw,3.2rem);line-height:1;color:var(--accent)}
 .cap p{font-size:var(--s1);line-height:1.45;text-wrap:balance}
@@ -396,37 +311,22 @@ html:not(.js) .cap{grid-area:auto;opacity:1;visibility:visible;transform:none;ma
 .gc-d{display:none!important}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .gc-l{display:none!important}:root:not([data-theme="light"]) .gc-d{display:block!important}}
 :root[data-theme="dark"] .gc-l{display:none!important}:root[data-theme="dark"] .gc-d{display:block!important}
-.years{position:relative;display:flex;justify-content:space-between;max-width:44rem;margin:1rem auto 0;padding:0;list-style:none}
+.years{position:relative;flex:1 1 auto;display:flex;justify-content:space-between;max-width:44rem;margin:0;padding:0;list-style:none}
 .years::before{content:"";position:absolute;left:1.5rem;right:1.5rem;top:1.05rem;height:2px;background:var(--line)}
-.years::after{content:"";position:absolute;left:1.5rem;top:1.05rem;height:2px;width:calc((100% - 3rem)*var(--p,0));background:var(--accent);transition:width .9s var(--ease)}
+.years::after{content:"";position:absolute;left:1.5rem;top:1.05rem;height:2px;width:calc((100% - 3rem)*var(--p,0));background:var(--accent);transition:width .6s var(--ease)}
 .years button{position:relative;z-index:1;display:grid;justify-items:center;gap:.5rem;width:3rem;font-size:.8rem;color:var(--muted);white-space:nowrap}
 .years button::before{content:"";width:14px;height:14px;margin-top:.65rem;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:background .3s,border-color .3s,transform .3s var(--ease),box-shadow .3s}
 .years button.past::before{background:var(--accent);border-color:var(--accent)}
 .years button[aria-current="true"]{color:var(--accent);font-weight:700}
 .years button[aria-current="true"]::before{background:var(--accent);border-color:var(--accent);transform:scale(1.35);box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 22%,transparent)}
 @media (max-width:700px){
-  .walk{max-width:none}
-  .pano{aspect-ratio:6/5;border-radius:18px}
-  .snap{width:25%;padding:1.6cqw 1.6cqw 0}
-  .snap span{height:3cqw}
-  .snap.big{width:66%}
-  .snap.big span{font-size:.8rem}
-  .w-nav{width:2.5rem;height:2.5rem;margin-top:-1.25rem;font-size:1.05rem}
-  .w-nav.prev{left:.5rem}.w-nav.next{right:.5rem}
-  .say{font-size:.9rem;bottom:4%}
-  .w-hint{font-size:.82rem;bottom:4%}
+  .reel{padding-top:.8rem;padding-bottom:1.8rem}
+  .print{padding:.45rem .45rem 0}
+  .w-nav{width:2.5rem;height:2.5rem;font-size:1rem;margin-top:-.15rem}
   .years button span{display:none}
-  .years{max-width:21rem}
-  .years button{width:2rem}
-  .years::before{left:1rem;right:1rem}
-  .years::after{left:1rem;width:calc((100% - 2rem)*var(--p,0))}
-}
-@media (prefers-reduced-motion:reduce){
-  .pano .fr{stroke-dashoffset:0}
-  .pano .bub{opacity:1}
-  .pano .ff{opacity:.8}
-  .pano .smoke{opacity:.4}
-  .w-hint{opacity:1}
+  .years button{width:1.5rem}
+  .years::before{left:.75rem;right:.75rem}
+  .years::after{left:.75rem;width:calc((100% - 1.5rem)*var(--p,0))}
 }
 
 /* listen: Gaon Connection */
@@ -649,25 +549,28 @@ html:not(.js) .cap{grid-area:auto;opacity:1;visibility:visible;transform:none;ma
 
 <section class="sec" id="roots" aria-labelledby="h-roots">
   <div class="wrap">
-    <div class="head"><p class="word">Walk</p><h2 id="h-roots">It began under a thatched roof.</h2></div>
+    <div class="head"><p class="word">Remember</p><h2 id="h-roots">It began under a thatched roof.</h2></div>
     <div class="walk" id="walk">
-      <div class="pano" id="pano" tabindex="0" role="group" aria-roledescription="illustrated journey" aria-label="One road, from a boy walking to school in the dark to this school, in eight stops. Drag, or use the arrow keys.">
-        <div class="pano-art" id="pano-art"></div>
-        <button type="button" class="snap" data-i="2" style="--rot:5deg" aria-label="See the real photograph: the school in its early years"><img src="img/bgv-early.webp" width="500" height="610" loading="lazy" alt="An early photograph from Bharatiya Gramin Vidyalaya" style="object-position:50% 58%"><span>The real school, early years</span></button>
-        <button type="button" class="snap" data-i="3" style="--rot:-4deg" aria-label="See the real photograph: Dr S.B. Misra and Nirmala Misra"><img src="img/bgv-founders.webp" width="800" height="533" loading="lazy" alt="Dr S.B. Misra and Nirmala Misra"><span>S.B. and Nirmala Misra</span></button>
-        <button type="button" class="snap" data-i="4" style="--rot:4deg" aria-label="See the real photograph: Neelesh Misra with his father"><img src="img/bgv-father-son.webp" width="500" height="300" loading="lazy" alt="Neelesh Misra with his father"><span>Neelesh with his father</span></button>
-        <button type="button" class="snap" data-i="5" style="--rot:-5deg" aria-label="See the real photograph: Dr Misra teaching"><img src="img/bgv-class.webp" width="800" height="450" loading="lazy" alt="Dr S.B. Misra teaching at Bharatiya Gramin Vidyalaya"><span>Dr Misra, still teaching</span></button>
-        <p class="say" id="w-say" role="status"></p>
-        <p class="w-hint" id="w-hint"><i aria-hidden="true">&harr;</i> Drag to walk. Tap what glows.</p>
-        <button type="button" class="w-nav prev" id="w-prev" aria-label="Back">&larr;</button>
-        <button type="button" class="w-nav next" id="w-next" aria-label="Walk on">&rarr;</button>
+      <div class="reel" id="reel" tabindex="0" role="group" aria-roledescription="photo album" aria-label="The Misra family and their school in eight photographs. Swipe, drag, or use the arrow keys.">
+        <figure class="print" style="--tilt:-1.5deg"><img src="img/roots-father.webp" width="1200" height="800" alt="Dr S.B. Misra, in white, sitting on a bench in the school corridor" style="object-position:26% 50%" draggable="false"><figcaption>Photo: Gaon Connection</figcaption></figure>
+        <figure class="print" style="--tilt:1.2deg"><img src="img/roots-fossil.webp" width="960" height="720" loading="lazy" alt="Ediacaran fossils in the rock at Mistaken Point, Newfoundland, with a coin for scale" draggable="false"><figcaption>Photo: Alicejmichel, Wikimedia Commons, CC BY-SA 4.0</figcaption></figure>
+        <figure class="print" style="--tilt:-1deg"><img src="img/roots-1972.webp" width="1280" height="720" loading="lazy" alt="The mud and thatch school building in 1972, with children and teachers standing outside" style="object-position:66% 50%" draggable="false"><figcaption>Photo: Gaon Connection</figcaption></figure>
+        <figure class="print" style="--tilt:1.6deg"><img src="img/roots-nirmala.webp" width="500" height="610" loading="lazy" alt="Nirmala Misra with students and staff in the school's first years" style="object-position:50% 64%" draggable="false"><figcaption>Photo: Gaon Connection</figcaption></figure>
+        <figure class="print" style="--tilt:-1.3deg"><img src="img/roots-parents.webp" width="474" height="502" loading="lazy" alt="Nirmala and S.B. Misra as a young couple, standing in a garden" style="object-position:50% 38%" draggable="false"><figcaption>Photo: Misrashailesh, Wikimedia Commons, CC BY-SA 4.0, cropped</figcaption></figure>
+        <figure class="print" style="--tilt:1deg"><img src="img/roots-today.webp" width="976" height="701" loading="lazy" alt="A school assembly at Bharatiya Gramin Vidyalaya, the founders standing among hundreds of students" style="object-position:50% 42%" draggable="false"><figcaption>Photo: Gaon Connection</figcaption></figure>
+        <figure class="print" style="--tilt:-1.6deg"><img src="img/roots-father-son.webp" width="500" height="300" loading="lazy" alt="Neelesh Misra talking with his father under the trees at the school" draggable="false"><figcaption>Photo: Gaon Connection</figcaption></figure>
+        <figure class="print" style="--tilt:1.3deg"><img src="img/nm-studio.webp" width="1200" height="800" loading="lazy" alt="Neelesh Misra at a studio microphone, wearing headphones" style="object-position:38% 50%" draggable="false"><figcaption>Photo: neeleshmisra.com</figcaption></figure>
       </div>
-      <ol class="years" id="years" aria-label="Jump to a stop on the road">
-        <li><button type="button"><span>4 am</span></button></li><li><button type="button"><span>1967</span></button></li><li><button type="button"><span>1972</span></button></li><li><button type="button"><span>Door to door</span></button></li><li><button type="button"><span>At home</span></button></li><li><button type="button"><span>Today</span></button></li><li><button type="button"><span>2012</span></button></li><li><button type="button"><span>2021</span></button></li>
-      </ol>
+      <div class="reel-nav">
+        <button type="button" class="w-nav" id="w-prev" aria-label="Previous photograph">&larr;</button>
+        <ol class="years" id="years" aria-label="Jump to a photograph">
+          <li><button type="button"><span>4 am</span></button></li><li><button type="button"><span>1967</span></button></li><li><button type="button"><span>1972</span></button></li><li><button type="button"><span>Door to door</span></button></li><li><button type="button"><span>At home</span></button></li><li><button type="button"><span>Today</span></button></li><li><button type="button"><span>2012</span></button></li><li><button type="button"><span>2021</span></button></li>
+        </ol>
+        <button type="button" class="w-nav" id="w-next" aria-label="Next photograph">&rarr;</button>
+      </div>
       <div class="caps" id="caps" aria-live="polite">
-        <div class="cap on"><span class="yr">4 am</span><p>A boy walks 12 km to school in the dark. The moon is his clock.</p></div>
-        <div class="cap"><span class="yr">1967</span><p>A geology student in Canada now, he finds some of Earth’s oldest large life in the rock. One fossil carries his name.</p></div>
+        <div class="cap on"><span class="yr">4 am</span><p>As a boy, Neelesh’s father walked 12 km to school, setting out at 4 am. The moon was his clock.</p></div>
+        <div class="cap"><span class="yr">1967</span><p>A geology student in Canada, he finds some of Earth’s oldest large life in the rock. One fossil now carries his name.</p></div>
         <div class="cap"><span class="yr">1972</span><p>He comes home. With Nirmala Misra he opens a school under a thatched roof in Kunaura, near Lucknow.</p></div>
         <div class="cap"><span class="yr">Door to door</span><p>Nirmala Misra knocks on every door, asking parents to send their children. Girls most of all.</p></div>
         <div class="cap"><span class="yr">At home</span><q>I seldom heard my parents have a conversation that did not involve the school.</q><p class="credit">Neelesh Misra, The Better India, 2022</p></div>
@@ -935,262 +838,36 @@ html:not(.js) .cap{grid-area:auto;opacity:1;visibility:visible;transform:none;ma
   seen($(".doors"),function(){$(".doors").classList.add("in")},.25);
   $$("[data-door]").forEach(function(a){a.addEventListener("click",function(){var d=$("#"+a.getAttribute("data-door"));setTimeout(function(){setDoor(d,true)},still?0:900)})});
 
-  /* walk: one illustrated road, eight stops, night to lamplight */
+  /* walk: the family album, real photographs */
   (function(){
-    var pano=$("#pano");if(!pano)return;
-    var art=$("#pano-art"),N=8,BW=800,GY=352,FY=386,WX=250,SK="#a86a3d",HR="#1d1a18";
-    function f(n){return Math.round(n*10)/10}
-    var seed=11;function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647}
-    function head(x,cy,r,hr,sk){return '<circle cx="'+f(x)+'" cy="'+f(cy)+'" r="'+f(r)+'" fill="'+(sk||SK)+'"/><path d="M'+f(x-r)+' '+f(cy)+'A'+f(r)+' '+f(r)+' 0 0 1 '+f(x+r)+' '+f(cy)+'Z" fill="'+(hr||HR)+'"/>'}
-    function per(x,y,h,c,hr,sk){var w=h*.17;return '<g><path d="M'+f(x-w)+' '+y+'L'+f(x-w*.62)+' '+f(y-h*.62)+'Q'+x+' '+f(y-h*.8)+' '+f(x+w*.62)+' '+f(y-h*.62)+'L'+f(x+w)+' '+y+'Z" fill="'+c+'"/>'+head(x,y-h*.85,h*.14,hr,sk)+'</g>'}
-    function sit(x,y,h,c,hr,sk){var w=h*.3;return '<g><path d="M'+f(x-w)+' '+y+'L'+f(x-w*.55)+' '+f(y-h*.56)+'Q'+x+' '+f(y-h*.74)+' '+f(x+w*.55)+' '+f(y-h*.56)+'L'+f(x+w)+' '+y+'Z" fill="'+c+'"/>'+head(x,y-h*.8,h*.17,hr,sk)+'</g>'}
-    function tree(x,y,s,l,t){return '<g><path d="M'+f(x-5*s)+' '+y+'L'+f(x-3*s)+' '+f(y-60*s)+'H'+f(x+3*s)+'L'+f(x+5*s)+' '+y+'Z" fill="'+t+'"/><g class="sway" fill="'+l+'"><circle cx="'+x+'" cy="'+f(y-84*s)+'" r="'+f(34*s)+'"/><circle cx="'+f(x-26*s)+'" cy="'+f(y-64*s)+'" r="'+f(24*s)+'"/><circle cx="'+f(x+26*s)+'" cy="'+f(y-62*s)+'" r="'+f(25*s)+'"/></g></g>'}
-    function hot(x,y,r,say,fx,pale){return '<g class="hot" tabindex="0" role="button" aria-label="'+say+'" data-say="'+say+'" data-fx="'+(fx||"")+'"><circle cx="'+x+'" cy="'+y+'" r="'+(r+9)+'" fill="#fff" fill-opacity="0"/><circle class="ring'+(pale?" pale":"")+'" cx="'+x+'" cy="'+y+'" r="'+r+'"/></g>'}
-    function ridge(x0,x1,base,a1,l1,a2,l2,ph){var d="M"+x0+" 470V"+base;for(var x=x0;x<=x1;x+=36)d+="L"+x+" "+f(base-a1*Math.sin(x/l1+ph)-a2*Math.sin(x/l2+ph*2.3));return d+"V470Z"}
-    var i,k,s,M=[],L=[];
-
-    /* 0. 4 am */
-    s='<path d="M300 424l60-6M430 436l80-8M604 418l70-6M112 430l50-5" stroke="#28335c" stroke-width="2" stroke-linecap="round"/>'+
-      tree(716,GY,1.1,"#0f1731","#0b1126")+tree(16,GY,.85,"#111a36","#0b1126")+
-      '<g fill="#3a4670"><circle class="smoke" cx="158" cy="244" r="7"/><circle class="smoke" style="animation-delay:-2s" cx="162" cy="244" r="6"/></g>'+
-      '<rect x="62" y="296" width="112" height="56" fill="#252f52"/><path d="M44 300L118 246L192 300Q118 288 44 300Z" fill="#161e3d"/><rect x="78" y="316" width="22" height="36" fill="#131a35"/>'+
-      '<path d="M546 372v-24a11 11 0 0 1 22 0v24Z" fill="#aab2cc"/><path d="M546 348a11 11 0 0 1 22 0v3h-22Z" fill="#c9ad55"/><text x="557" y="367" text-anchor="middle" font-size="11" font-weight="700" fill="#141b36">12</text>';
-    M[0]=s;
-    s='<rect x="134" y="312" width="18" height="16" rx="2" fill="#ffcf7a"/><circle cx="143" cy="320" r="36" fill="url(#wwg)"/>';
-    [[380,300],[432,334],[474,284],[522,320],[612,298],[652,338],[330,342],[592,266],[690,318]].forEach(function(p,j){s+='<circle class="ff" style="animation-delay:-'+(j*.9%3.4).toFixed(1)+'s" cx="'+p[0]+'" cy="'+p[1]+'" r="1.9" fill="#ffe38a"/>'});
-    L[0]=s+hot(557,356,20,"12 km to the nearest school.","",1);
-
-    /* 1. 1967, Newfoundland */
-    s='<rect x="8" y="262" width="640" height="92" fill="url(#wsea)"/><path d="M148 262h36l-6 7h-24ZM160 262v-9h11v9M165 253v-7" fill="#51667a" stroke="#51667a" stroke-width="1.4"/>';
-    [[40,280],[130,300],[222,276],[300,284],[392,278],[470,270],[90,326],[250,334],[180,312],[30,306],[540,276],[120,274]].forEach(function(p,j){s+='<path class="wv" style="animation-delay:-'+(j*.7%3.2).toFixed(1)+'s" d="M'+p[0]+' '+p[1]+'q6-4 12 0q6 4 12 0" fill="none" stroke="#f1f8f9" stroke-width="1.7" stroke-linecap="round" opacity=".85"/>'});
-    s+='<path d="M-150 354V334Q-80 250 2 290Q36 312 58 354Z" fill="#323d55"/>'+
-      '<path d="M588 354L602 302L592 264L632 224L662 228L702 188L772 182L800 214L822 354Z" fill="#7b868b"/><path d="M588 354L602 302L592 264L632 224L644 354Z" fill="#69747a"/>'+
-      '<path d="M606 302L812 294M598 264L806 256M640 226L800 220" stroke="#5c676d" stroke-width="2" opacity=".55" fill="none"/>'+
-      '<path d="M632 224L662 228L702 188L772 182L800 214" stroke="#8aa06f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'+
-      '<path d="M716 186l16-23 16 21Z" fill="#c8553d"/>'+
-      '<path d="M310 354L336 296Q440 272 550 292L574 354Z" fill="#a9b1b5"/><path d="M336 296Q440 272 550 292L544 301Q440 283 342 305Z" fill="#cdd3d6"/><path d="M356 344l14-10M528 340l12-12" stroke="#7d868b" stroke-width="1.5"/>'+
-      '<g class="frond" transform="translate(442,326) rotate(-3)" fill="none" stroke="#4d565c" stroke-linecap="round"><path class="fr" pathLength="1" style="--i:0" d="M-90 0H90" stroke-width="2.4"/>';
-    for(i=-9,k=1;i<=9;i++){var fx=i*9.4,len=24*Math.cos(i/10*1.5708)+3,lean=len*.45;
-      [[1,-1],[-1,1]].forEach(function(d,side){var x0=fx+(side?4.7:0);s+='<path class="fr" pathLength="1" style="--i:'+(k++)+'" d="M'+f(x0)+' 0L'+f(x0+d[0]*lean)+' '+f(d[1]*len)+'" stroke-width="1.7"/>'})}
-    s+='</g><path d="M584 351L600 319" stroke="#6b4a2e" stroke-width="3.5" stroke-linecap="round"/><path d="M592 315l14 7-3 6-14-7Z" fill="#3b4248"/>';
-    [[60,150,0],[150,118,-6],[10,196,-11]].forEach(function(p){s+='<g transform="translate('+p[0]+','+p[1]+')"><g class="gull" style="animation-delay:'+p[2]+'s"><path class="flap" d="M0 0q6-7 12 0q6-7 12 0" fill="none" stroke="#445266" stroke-width="2" stroke-linecap="round"/></g></g>'});
-    M[1]=s;L[1]=hot(442,324,38,"Fractofusus misrai. It carries his name.","frond");
-
-    /* 2. 1972, the thatched roof */
-    var KC=["#e9b44c","#c8553d","#7fb2d9","#f1ead8","#8fb56a","#d98a3d"];
-    s=tree(722,GY,1.1,"#8a9a4e","#6b4a2e")+tree(74,GY,.95,"#93a052","#6b4a2e")+
-      '<rect x="340" y="318" width="290" height="34" fill="#cfa06a"/><rect x="336" y="268" width="7" height="84" fill="#7a5a36"/><rect x="478" y="268" width="7" height="84" fill="#7a5a36"/><rect x="626" y="268" width="7" height="84" fill="#7a5a36"/><rect x="326" y="264" width="318" height="6" fill="#6b4a2e"/>'+
-      '<path d="M300 272L484 194L668 272Q484 252 300 272Z" fill="#c8963f"/><path d="M484 197L336 264M484 197L392 258M484 197L440 255M484 197L484 253M484 197L528 255M484 197L576 258M484 197L632 264" stroke="#9a6f28" stroke-width="2" opacity=".55"/><path d="M300 272Q484 252 668 272" stroke="#a87a30" stroke-width="6" stroke-dasharray="3 4" fill="none"/>'+
-      '<path d="M556 352L566 284M612 352L602 284" stroke="#6b4a2e" stroke-width="3"/><rect x="551" y="276" width="64" height="44" rx="2" fill="#24332d" stroke="#7a5a36" stroke-width="3"/><text class="hi" x="583" y="304" text-anchor="middle" font-size="17" fill="#f4eede">क ख ग</text>';
-    for(i=0;i<6;i++)s+=sit(366+i*28,343,26,KC[(i+3)%6]);
-    for(i=0;i<7;i++)s+=sit(354+i*29,353,30,KC[i%6]);
-    s+='<g class="bell"><path d="M352 269v10" stroke="#5a4326" stroke-width="2"/><path d="M343 294q0-15 9-15t9 15Z" fill="#d9a441"/><circle cx="352" cy="296" r="2.6" fill="#8a6420"/></g>'+
-      '<circle cx="656" cy="340" r="11" fill="#b5653a"/><rect x="650" y="326" width="12" height="4" rx="2" fill="#8a4a2a"/>';
-    M[2]=s;L[2]=hot(352,288,17,"The first bell.","bell")+hot(583,298,31,"No electricity. No proper road. A school.");
-
-    /* 3. door to door */
-    var WC=["#e2b384","#ecc79a","#d9a273"],RC=["#b8893f","#a85a3c","#b8893f"],GC=["#e9b44c","#7fb2d9","#d95f7a"],DS=["She knocks. A door opens.","One more child for school.","Girls most of all."];
-    s=tree(724,GY,1.05,"#6f9a5a","#6b4a2e")+tree(70,GY,1,"#79a05c","#6b4a2e");L[3]="";
-    [292,408,524].forEach(function(x0,j){
-      s+='<rect x="'+x0+'" y="278" width="100" height="74" fill="'+WC[j]+'"/><path d="M'+(x0-14)+' 284L'+(x0+50)+' 220L'+(x0+114)+' 284Q'+(x0+50)+' 268 '+(x0-14)+' 284Z" fill="'+RC[j]+'"/><rect x="'+(x0-4)+'" y="345" width="108" height="7" fill="#b98a5c"/>'+
-        '<rect x="'+(x0+66)+'" y="298" width="21" height="18" rx="1.5" fill="#5a3d28"/><path d="M'+(x0+76.5)+' 298v18M'+(x0+66)+' 307h21" stroke="'+WC[j]+'" stroke-width="1.5"/>'+
-        '<g class="hdoor"><rect x="'+(x0+15)+'" y="298" width="35" height="54" fill="#2e1c10"/><rect class="dglow" x="'+(x0+15)+'" y="298" width="35" height="54" fill="url(#wdg)"/>'+
-        '<g class="hleaf"><rect x="'+(x0+15)+'" y="298" width="35" height="54" fill="#6b4226"/><path d="M'+(x0+32.5)+' 298v54M'+(x0+15)+' 325h35" stroke="#553218" stroke-width="1.5"/><circle cx="'+(x0+44)+'" cy="327" r="2" fill="#e9b44c"/></g>'+
-        '<g class="kid">'+per(x0+32,352,41,GC[j])+'</g></g>';
-      L[3]+=hot(x0+32,326,21,DS[j],"door"+j)});
-    s+='<g fill="#cfc6b4"><circle class="smoke" cx="470" cy="216" r="6"/><circle class="smoke" style="animation-delay:-2s" cx="474" cy="216" r="5"/></g><circle cx="640" cy="342" r="9" fill="#b5653a"/><circle cx="656" cy="345" r="7" fill="#c7764a"/>';
-    M[3]=s;
-
-    /* 4. at home */
-    function bub(x,y,j,icon){return '<g transform="translate('+x+','+y+')"><g class="bub" style="--i:'+j+'"><path d="M-17 -30h34a5 5 0 0 1 5 5v15a5 5 0 0 1 -5 5h-22l-8 8v-8h-4a5 5 0 0 1 -5 -5v-15a5 5 0 0 1 5 -5Z" fill="#fffdf7" stroke="#e3d6b8"/>'+icon+'</g></g>'}
-    s=tree(728,GY,1.1,"#6c9a5c","#6b4a2e")+tree(70,GY,1,"#74a05e","#6b4a2e")+
-      '<rect x="336" y="250" width="300" height="102" fill="#ecd3a6"/><rect x="326" y="238" width="320" height="14" rx="2" fill="#b8734a"/>'+
-      '<rect x="366" y="300" width="42" height="32" rx="2" fill="#7fb2c9" stroke="#8a5a36" stroke-width="3"/><path d="M387 300v32M366 316h42" stroke="#8a5a36" stroke-width="2"/>'+
-      '<rect x="570" y="296" width="36" height="56" fill="#7a4a2c"/><circle cx="577" cy="326" r="2" fill="#e9b44c"/>'+
-      '<path d="M316 292L656 292L640 264L332 264Z" fill="#a85f3e"/><path d="M324 278h324" stroke="#8f4d30" stroke-width="2"/><rect x="330" y="292" width="6" height="60" fill="#7a5a36"/><rect x="636" y="292" width="6" height="60" fill="#7a5a36"/>'+
-      '<path d="M424 337v15M536 337v15" stroke="#6b4a2e" stroke-width="4" stroke-linecap="round"/><rect x="414" y="331" width="132" height="7" rx="3" fill="#d9c7a0" stroke="#6b4a2e" stroke-width="1.5"/>'+
-      sit(452,332,44,"#f4eede")+'<circle cx="518" cy="298" r="4.2" fill="'+HR+'"/>'+sit(508,332,42,"#c8553d")+
-      '<g class="bubs">'+bub(446,288,0,'<path d="M-9 -24h8v11h-8ZM1 -24h8v11h-8Z" fill="#d41f26"/>')+bub(514,286,1,'<path d="M-7 -13q0-12 7-12t7 12Z" fill="#d9a441"/><circle cx="0" cy="-11.5" r="2" fill="#8a6420"/>')+bub(480,268,2,'<rect x="-10" y="-25" width="20" height="13" rx="1.5" fill="#24332d"/><path d="M-6 -18.5h12" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>')+'</g>'+
-      '<path d="M604 238Q640 190 668 150" stroke="#8a7a66" stroke-width="1" fill="none"/><g class="kite"><path d="M668 150l14-20 12 22-16 16Z" fill="#d41f26"/><path d="M682 130l-4 38M668 150l26 2" stroke="#fff" stroke-width="1" opacity=".7"/><path d="M678 168q-6 8 0 14t-2 14" stroke="#e9b44c" stroke-width="2" fill="none" stroke-linecap="round"/></g><rect x="664" y="332" width="20" height="20" fill="#cf8f62"/><path d="M674 332q-11-14 0-25q11 11 0 25Z" fill="#4f8a45"/>';
-    M[4]=s;L[4]=hot(480,310,30,"Every conversation came back to the school.","talk");
-
-    /* 5. today */
-    s=tree(732,GY,1.1,"#5f9457","#6b4a2e")+tree(72,GY,1.05,"#67995a","#6b4a2e")+
-      '<rect x="298" y="228" width="368" height="124" fill="#f3e6c8"/><rect x="290" y="218" width="384" height="12" rx="2" fill="#b8553d"/><rect x="298" y="346" width="368" height="6" fill="#d9c7a0"/>';
-    for(i=0;i<9;i++){var wx=312+i*40;s+='<rect x="'+wx+'" y="240" width="24" height="27" rx="1.5" fill="#86b9d1"/>';if(i!==4)s+='<rect x="'+wx+'" y="302" width="24" height="29" rx="1.5" fill="#86b9d1"/>'}
-    s+='<rect x="398" y="275" width="168" height="18" rx="2" fill="#1f3d5c"/><text class="hi" x="482" y="288.5" text-anchor="middle" font-size="11" fill="#fff">भारतीय ग्रामीण विद्यालय</text>'+
-      '<path d="M466 352v-40a16 16 0 0 1 32 0v40Z" fill="#8a4a32"/><path d="M482 218v-54" stroke="#5a5a5a" stroke-width="2.5"/>'+
-      '<g class="flag"><rect x="483" y="166" width="30" height="6.6" fill="#f39a2e"/><rect x="483" y="172.6" width="30" height="6.6" fill="#fff"/><rect x="483" y="179.2" width="30" height="6.6" fill="#2e8b3d"/><circle cx="498" cy="175.9" r="2.3" fill="none" stroke="#1f3d8c"/></g>'+
-      '<g class="bell"><path d="M584 296v6" stroke="#5a4326" stroke-width="2"/><path d="M575 318q0-16 9-16t9 16Z" fill="#d9a441"/><circle cx="584" cy="320" r="2.6" fill="#8a6420"/></g><g class="kids">';
-    for(k=0,i=0;k<3;k++)for(var kx=312+k*9;kx<656;kx+=21,i++)s+='<g class="hopper" style="--i:'+i+'">'+per(kx,355+k*8,25+k*3,i%7===3?"#c8553d":(i%2?"#6aa6d8":"#8dbde6"),i%5===2?"#3a2a1c":HR)+'</g>';
-    M[5]=s+'</g>';L[5]=hot(584,310,17,"Nearly 1,000 children, every morning.","hop")+hot(498,186,20,"More than fifty years.");
-
-    /* 6. 2012, Gaon Connection */
-    s='<path d="M18 352Q64 258 110 352Z" fill="#dcb85a"/><path d="M40 330q24-30 48 0" stroke="#c49c40" stroke-width="2" fill="none"/>'+
-      '<path d="M536 352Q548 300 530 256H592Q574 300 586 352Z" fill="#6b4a2e"/><path d="M480 262v50M500 270v38M624 268v42M646 258v56" stroke="#6b4a2e" stroke-width="2.5" stroke-linecap="round"/>'+
-      '<g class="sway" fill="#7c8c3d"><circle cx="561" cy="204" r="66"/><circle cx="492" cy="232" r="48"/><circle cx="632" cy="230" r="50"/><circle cx="561" cy="246" r="54"/></g>'+
-      '<rect x="440" y="338" width="232" height="14" rx="2" fill="#c9a77a"/><rect x="440" y="338" width="232" height="4" rx="2" fill="#dcc09a"/>'+
-      sit(468,338,40,"#f4eede","#c8332b")+sit(518,338,40,"#d98a3d")+
-      '<g class="paper"><rect x="474" y="302" width="38" height="25" rx="1" fill="#fbf7ec" stroke="#cfc6b0"/><rect x="477" y="305" width="32" height="5" fill="#d41f26"/><path d="M477 314h14M495 314h14M477 318h14M495 318h14M477 322h14M495 322h9" stroke="#8a8578" stroke-width="1.2"/></g>'+
-      sit(652,338,38,"#7fb2d9")+'<rect x="598" y="324" width="28" height="14" rx="2" fill="#7a3b2e"/><circle cx="606" cy="331" r="4" fill="#e9d9b0"/><path d="M618 324l8-15" stroke="#3a3a3a" stroke-width="1.5"/>'+
-      '<g fill="none" stroke="#d41f26" stroke-width="2" stroke-linecap="round"><path class="rw" d="M629 305a7 7 0 0 1 5 5"/><path class="rw" style="animation-delay:-.6s" d="M631 299a13 13 0 0 1 9 10"/><path class="rw" style="animation-delay:-1.2s" d="M633 293a19 19 0 0 1 14 15"/></g>'+
-      '<path d="M352 352v-78" stroke="#6b4a2e" stroke-width="5"/><rect x="302" y="230" width="100" height="46" rx="4" fill="#fffdf7" stroke="#d9c9a4" stroke-width="2"/><image href="img/gc-logo-light.png" x="310" y="236" width="84" height="34" preserveAspectRatio="xMidYMid meet"/>'+
-      per(708,GY,72,"#3d5a80")+per(742,GY,74,"#f4eede","#c8332b")+'<path d="M716 308l14-6" stroke="#2b2b33" stroke-width="2.5" stroke-linecap="round"/>';
-    M[6]=s;L[6]=hot(493,314,25,"Launched from this village, Kunaura.","paper")+hot(612,328,17,"Rural India, in its own voice.");
-
-    /* 7. 2021, under the tree */
-    var LN=[[334,280],[366,296],[398,306],[588,306],[620,294],[650,280]];
-    s='<path d="M468 352Q482 296 462 236H524Q504 296 518 352Z" fill="#33242a"/><g class="sway" fill="#2c3d3a"><circle cx="493" cy="166" r="76"/><circle cx="418" cy="204" r="56"/><circle cx="568" cy="202" r="58"/><circle cx="493" cy="224" r="62"/><circle cx="356" cy="234" r="36"/><circle cx="630" cy="232" r="38"/></g>';
-    LN.forEach(function(p){s+='<path d="M'+p[0]+' 248V'+(p[1]-7)+'" stroke="#1d1518" stroke-width="1.2"/><rect x="'+(p[0]-4.5)+'" y="'+(p[1]-7)+'" width="9" height="13" rx="2" fill="#3a2a22"/>'});
-    s+='<path d="M446 236v18M538 236v18" stroke="#1d1518" stroke-width="1.5"/><rect x="418" y="252" width="148" height="48" rx="7" fill="#d41f26"/><image href="img/signature.png" x="444" y="256" width="96" height="28" preserveAspectRatio="xMidYMid meet"/><text x="492" y="293" text-anchor="middle" font-size="6.2" font-weight="700" letter-spacing=".9" fill="#fff">SCHOOL OF CREATIVE INTELLIGENCE</text>';
-    [[322,360,30,"#d9a441"],[352,355,40,"#3d5a80"],[384,362,30,"#b84e3a"],[414,356,42,"#e9e2cf"],[446,363,28,"#6e9fc4"],[478,357,40,"#59636e"],[510,363,28,"#d9a441"],[540,356,42,"#8a4a5a"],[572,362,30,"#8fbcd6"],[602,356,40,"#2f3b52"],[634,362,30,"#c97d3a"]].forEach(function(p){s+=sit(p[0],p[1],p[2],p[3])});
-    s+='<path d="M414 331v10M352 331v9" stroke="#d41f26" stroke-width="2.4" stroke-linecap="round"/>';
-    M[7]=s;
-    s='<g class="lamps"><g class="ln" style="--i:5"><ellipse cx="492" cy="368" rx="210" ry="30" fill="#ffb24a" opacity=".17"/></g>';
-    LN.forEach(function(p,j){s+='<g class="ln" style="--i:'+j+'"><circle class="halo" cx="'+p[0]+'" cy="'+p[1]+'" r="24" fill="url(#wlg)"/><rect x="'+(p[0]-2.6)+'" y="'+(p[1]-4.6)+'" width="5.2" height="8.2" rx="1.2" fill="#ffd67a"/></g>'});
-    s+='</g>';[[300,320],[690,300],[720,340],[270,300]].forEach(function(p,j){s+='<circle class="ff" style="animation-delay:-'+j+'s" cx="'+p[0]+'" cy="'+p[1]+'" r="1.8" fill="#ffe38a"/>'});
-    L[7]=s+hot(366,294,17,"One story lights another.","lamps",1);
-
-    /* the people who carry the lamp */
-    function fig(o){var x=o.x||0,h=o.h,w=h*.17,r=h*.125,cy=-h*.86,b="",hem=o.sari?0:-h*.36,sp=o.sari?1.2:.82,c=o.c;
-      if(!o.sari)[-1,1].forEach(function(d){b+='<path class="leg" data-d="'+d+'" data-hx="'+f(x+d*w*.3)+'" data-hy="'+f(-h*.42)+'" d="M'+f(x+d*w*.3)+' '+f(-h*.42)+'V-2" stroke="'+o.legs+'" stroke-width="'+f(h*.085)+'" stroke-linecap="round"/>'});
-      if(o.bag)b+='<rect x="'+f(x-w*1.5)+'" y="'+f(-h*.62)+'" width="'+f(w*.95)+'" height="'+f(h*.24)+'" rx="'+f(h*.03)+'" fill="'+o.bag+'"/>';
-      if(o.stick)b+='<path d="M'+f(x+w*1.5)+' -1L'+f(x+w*1.1)+' '+f(-h*.52)+'" stroke="#6b4a2e" stroke-width="2.4" stroke-linecap="round"/>';
-      b+='<path d="M'+f(x-w*sp)+' '+f(hem)+'L'+f(x-w*.62)+' '+f(-h*.64)+'Q'+x+' '+f(-h*.82)+' '+f(x+w*.62)+' '+f(-h*.64)+'L'+f(x+w*sp)+' '+f(hem)+'Z" fill="'+c+'"/>';
-      if(o.sari)b+='<path d="M'+f(x-w*.62)+' '+f(-h*.64)+'Q'+x+' '+f(-h*.8)+' '+f(x+w*.56)+' '+f(-h*.66)+'L'+f(x-w*.25)+' '+f(-h*.18)+'L'+f(x-w*1.02)+' '+f(-h*.18)+'Z" fill="'+o.c2+'"/>';
-      if(o.stole)b+='<path d="M'+f(x-w*.45)+' '+f(-h*.72)+'L'+f(x-w*.3)+' '+f(-h*.4)+'M'+f(x+w*.45)+' '+f(-h*.72)+'L'+f(x+w*.3)+' '+f(-h*.44)+'" stroke="'+o.stole+'" stroke-width="'+f(h*.06)+'" stroke-linecap="round"/>';
-      if(o.bun)b+='<circle cx="'+f(x-r*.95)+'" cy="'+f(cy+r*.15)+'" r="'+f(r*.5)+'" fill="'+(o.hr||HR)+'"/>';
-      b+=head(x,cy,r,o.hr);
-      if(o.beard)b+='<path d="M'+f(x-r*.9)+' '+f(cy+r*.44)+'Q'+x+' '+f(cy+r*1.86)+' '+f(x+r*.9)+' '+f(cy+r*.44)+'Q'+x+' '+f(cy+r*1.2)+' '+f(x-r*.9)+' '+f(cy+r*.44)+'Z" fill="'+(o.hr||HR)+'"/>';
-      var l="";if(o.lamp){var hx=f(x+h*.27),hy=f(-h*.5);b+='<path d="M'+f(x+w*.3)+' '+f(-h*.62)+'L'+hx+' '+hy+'" stroke="'+c+'" stroke-width="'+f(h*.065)+'" stroke-linecap="round"/><circle cx="'+hx+'" cy="'+hy+'" r="'+f(h*.035)+'" fill="'+SK+'"/>';
-        l='<circle class="wl-halo" cx="'+hx+'" cy="'+f(hy+11)+'" r="50" fill="url(#wlg)"/><path d="M'+hx+' '+hy+'v5" stroke="#2a1c12" stroke-width="1.4"/><rect x="'+f(hx-4.2)+'" y="'+f(hy+5)+'" width="8.4" height="12" rx="2" fill="#2a1c12"/><rect x="'+f(hx-2.3)+'" y="'+f(hy+7.4)+'" width="4.6" height="7" rx="1.2" fill="#ffd67a"/>'}
-      return [b,l]}
-    var KUR="#f4eede",PJ="#d5c8a8",
-      P=[[{h:60,c:"#b9c1d8",legs:SK,bag:"#6f5a48",lamp:1}],
-         [{h:92,c:"#3d5a80",legs:"#23262e",bag:"#7a5a36",lamp:1}],
-         [{x:-32,h:92,c:KUR,legs:PJ},{x:6,h:84,c:"#c8553d",c2:"#e9b44c",sari:1,bun:1,lamp:1}],
-         [{x:-60,h:92,c:KUR,legs:PJ},{x:-24,h:84,c:"#c8553d",c2:"#e9b44c",sari:1,bun:1},{x:14,h:50,c:"#7fb2d9",legs:SK,bag:"#b8553d",lamp:1}],
-         [{x:-64,h:88,c:KUR,legs:PJ,hr:"#ececec",stick:1},{x:-30,h:80,c:"#a8506a",c2:"#e2c48a",sari:1,bun:1,hr:"#cfcfcf"},{x:10,h:94,c:KUR,legs:"#2b2b33",stole:"#d41f26",beard:1,lamp:1}],
-         [{h:94,c:KUR,legs:"#2b2b33",stole:"#d41f26",beard:1,lamp:1}]],
-      PB=[.5,1.5,3.5,4.5,5.5],who="",wl="";
-    P.forEach(function(grp){var b="",l="";grp.forEach(function(o){var r=fig(o);b+=r[0];l+=r[1]});who+='<g class="pp">'+b+'</g>';wl+='<g class="pp">'+l+'</g>'});
-
-    /* sky, far land, near grass */
-    var stars="";for(i=0;i<54;i++)stars+='<circle class="tw" style="animation-delay:-'+(rnd()*2.4).toFixed(1)+'s" cx="'+f(rnd()*800)+'" cy="'+f(6+rnd()*226)+'" r="'+f(.6+rnd()*1.1)+'"/>';
-    var clouds="";[[120,70,1],[430,112,.8],[760,58,1.1],[1040,96,.9],[1330,64,1]].forEach(function(p){clouds+='<g transform="translate('+p[0]+','+p[1]+') scale('+p[2]+')"><ellipse rx="46" ry="13"/><ellipse cx="-18" cy="-9" rx="22" ry="12"/><ellipse cx="14" cy="-12" rx="26" ry="15"/></g>'});
-    var mid="";for(var mx=-30;mx<3760;mx+=64+rnd()*96){var mr=12+rnd()*10,mh=22+rnd()*26;mid+='<path d="M'+f(mx-2)+' 354V'+f(354-mh)+'h4V354Z"/><circle cx="'+f(mx)+'" cy="'+f(352-mh-mr*.6)+'" r="'+f(mr)+'"/><circle cx="'+f(mx-mr*.8)+'" cy="'+f(352-mh)+'" r="'+f(mr*.7)+'"/><circle cx="'+f(mx+mr*.8)+'" cy="'+f(352-mh+1)+'" r="'+f(mr*.72)+'"/>'}
-    var fore='<rect x="-200" y="444" width="9200" height="12"/>';for(var gx=-60;gx<8900;gx+=26+rnd()*58){var g1=428-rnd()*14,g2=420-rnd()*16,g3=430-rnd()*12;fore+='<path d="M'+f(gx)+' 452L'+f(gx-7)+' '+f(g1)+'L'+f(gx+4)+' 452L'+f(gx+6)+' '+f(g2)+'L'+f(gx+10)+' 452L'+f(gx+18)+' '+f(g3)+'L'+f(gx+15)+' 452Z"/>'}
-    var road="M-900 "+f(372);for(var rx=-900;rx<=7400;rx+=60)road+="L"+rx+" "+f(371+2*Math.sin(rx/95));for(rx=7400;rx>=-900;rx-=60)road+="L"+rx+" "+f(399+2.4*Math.sin(rx/70+1));road+="Z";
-    function stops(a){return a.map(function(p){return '<stop offset="'+p[0]+'" stop-color="'+p[1]+'"/>'}).join("")}
-    var svg='<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="An illustrated road through the story of the Misra family and their school"><defs>'+
-      '<linearGradient id="wsky" x1="0" y1="0" x2="0" y2="1"><stop id="w-s0" offset="0" stop-color="#0a0f24"/><stop id="w-s1" offset=".8" stop-color="#1d2a52"/></linearGradient>'+
-      '<linearGradient id="wsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb4c4"/><stop offset="1" stop-color="#5f8aa6"/></linearGradient>'+
-      '<linearGradient id="wgr" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="6400" y2="0">'+stops([[0,"#1a2440"],[.116,"#1a2440"],[.134,"#7d8a84"],[.241,"#7d8a84"],[.259,"#c7a66a"],[.36,"#c7a66a"],[.4,"#b7ae68"],[.55,"#a8b164"],[.7,"#9db565"],[.76,"#b9ad62"],[.866,"#c9a25c"],[.884,"#7d6552"],[1,"#5b4a52"]])+'</linearGradient>'+
-      '<linearGradient id="wpt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="6400" y2="0">'+stops([[0,"#303c62"],[.116,"#303c62"],[.134,"#a9b0a8"],[.241,"#a9b0a8"],[.259,"#e6d2a2"],[.866,"#e6d2a2"],[.884,"#a98a76"],[1,"#8a7372"]])+'</linearGradient>'+
-      '<radialGradient id="wmg"><stop offset="0" stop-color="#fdf0c2" stop-opacity=".5"/><stop offset="1" stop-color="#fdf0c2" stop-opacity="0"/></radialGradient>'+
-      '<radialGradient id="wsg"><stop offset="0" stop-color="#fff6d8"/><stop offset=".3" stop-color="#ffe2a0" stop-opacity=".65"/><stop offset="1" stop-color="#ffe2a0" stop-opacity="0"/></radialGradient>'+
-      '<radialGradient id="wlg"><stop offset="0" stop-color="#ffd67a" stop-opacity=".75"/><stop offset=".45" stop-color="#ffb24a" stop-opacity=".28"/><stop offset="1" stop-color="#ffb24a" stop-opacity="0"/></radialGradient>'+
-      '<linearGradient id="wdg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffdf9a"/><stop offset="1" stop-color="#f0a850"/></linearGradient><radialGradient id="wwg"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".5"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient></defs>'+
-      '<rect width="800" height="450" fill="url(#wsky)"/><g id="w-stars" fill="#f4ecdc">'+stars+'</g>'+
-      '<g id="w-moon"><g class="hot" tabindex="0" role="button" aria-label="No watch. The moon was his clock." data-say="No watch. The moon was his clock." data-fx=""><circle cx="590" cy="104" r="70" fill="url(#wmg)"/><path transform="translate(322,36)" d="M246 30a34 34 0 1 0 22 60 27 27 0 0 1-22-60Z" fill="#f8dd98"/><circle class="ring pale" cx="582" cy="100" r="48"/></g></g>'+
-      '<g id="w-sun"><circle r="130" fill="url(#wsg)"/><circle r="30" fill="#fff3cf"/></g>'+
-      '<g id="w-cl" fill="#fff">'+clouds+'</g>'+
-      '<g id="w-birds" fill="none" stroke="#3a4352" stroke-width="2" stroke-linecap="round"><g transform="translate(0,96)"><g class="bird"><path class="flap" d="M0 0q6-7 12 0q6-7 12 0"/></g></g><g transform="translate(0,150)"><g class="bird" style="animation-delay:-9s"><path class="flap" d="M0 0q5-6 10 0q5-6 10 0"/></g></g><g transform="translate(0,60)"><g class="bird" style="animation-delay:-17s"><path class="flap" d="M0 0q5-6 10 0q5-6 10 0"/></g></g></g>'+
-      '<g id="w-far" fill="currentColor"><path d="'+ridge(-80,2400,262,26,170,12,61,.6)+'"/><path d="'+ridge(-80,2400,298,15,120,8,47,2)+'"/><path d="'+ridge(-80,2400,298,15,120,8,47,2)+'" fill="#000" opacity=".1"/></g>'+
-      '<g id="w-mid" fill="currentColor">'+mid+'</g>'+
-      '<g id="w-main"><rect x="-900" y="352" width="8300" height="110" fill="url(#wgr)"/><path d="'+road+'" fill="url(#wpt)"/><rect x="-900" y="412" width="8300" height="50" fill="#000" opacity=".07"/>';
-    for(i=0;i<N;i++)svg+='<g class="sc" transform="translate('+i*BW+',0)">'+M[i]+'</g>';
-    svg+='</g><g id="w-who">'+who+'</g><g id="w-glow">';
-    for(i=0;i<N;i++)svg+='<g class="sc" transform="translate('+i*BW+',0)">'+L[i]+'</g>';
-    svg+='</g><g id="w-wl">'+wl+'</g><g id="w-fore" fill="currentColor">'+fore+'</g></svg>';
-    art.innerHTML=svg;
-
-    var el={};["s0","s1","stars","moon","sun","cl","birds","far","mid","main","who","glow","wl","fore"].forEach(function(n){el[n]=$("#w-"+n,art)});
-    var pb=$$(".pp",el.who),pl=$$(".pp",el.wl),legs=$$(".leg",el.who),scM=$$(".sc",el.main),scL=$$(".sc",el.glow),doors=$$(".hdoor",art),
-      caps=$$(".cap",$("#caps")),years=$("#years"),btns=$$("button",years),snaps=$$(".snap",pano),sayEl=$("#w-say"),prev=$("#w-prev"),next=$("#w-next");
-    function hex(h){return [parseInt(h.substr(1,2),16),parseInt(h.substr(3,2),16),parseInt(h.substr(5,2),16)]}
-    var K={top:["#0a0f24","#7f9ab8","#f3b77a","#8fc7e8","#86c2ea","#79b8e6","#f0a95e","#251f4a"].map(hex),
-      bot:["#1d2a52","#f0d9cc","#fde9c4","#e9f4f1","#eef5e6","#dff0ee","#fbe0b0","#d0694a"].map(hex),
-      far:["#141b36","#8c9fb3","#c9a273","#9bb7a4","#9dbb9c","#93b89a","#cc9f60","#4a3558"].map(hex),
-      mid:["#0f1630","#5d7377","#a08a4c","#6f9560","#6c9a5c","#5f9457","#a3843f","#2f2445"].map(hex),
-      fore:["#070b1c","#3f4f4c","#6b5a30","#4a7a3c","#487a3a","#42763a","#75592a","#1a1530"].map(hex),
-      star:[1,.1,0,0,0,0,0,.75],moon:[1,.22,0,0,0,0,0,0],cloud:[.07,.55,.75,.92,.92,.92,.7,.14],bird:[0,0,.8,.8,.8,.8,.7,0],lamp:[1,.45,.4,.2,.2,.2,.5,1]};
-    function mix(a,j,t){var A=a[j],B=a[Math.min(N-1,j+1)];if(typeof A==="number")return f((A+(B-A)*t)*100)/100;
-      return "rgb("+Math.round(A[0]+(B[0]-A[0])*t)+","+Math.round(A[1]+(B[1]-A[1])*t)+","+Math.round(A[2]+(B[2]-A[2])*t)+")"}
-    var u=0,cur=0,at=-1,anim=null,raf=0,lastU=0,phase=0,auto=0,sayT=0;
-    function render(){var j=Math.max(0,Math.min(N-1,Math.floor(u))),t=Math.max(0,Math.min(1,u-j)),cam=u*BW;
-      el.s0.setAttribute("stop-color",mix(K.top,j,t));el.s1.setAttribute("stop-color",mix(K.bot,j,t));
-      el.stars.setAttribute("opacity",mix(K.star,j,t));el.moon.setAttribute("opacity",mix(K.moon,j,t));el.moon.setAttribute("transform","translate(0,"+f(u*50)+")");
-      el.moon.style.pointerEvents=u<.4?"":"none";el.moon.classList.toggle("off",u>=.4);el.birds.setAttribute("opacity",mix(K.bird,j,t));
-      var su=(u-1.15)/6.3;el.sun.setAttribute("opacity",su<=0?0:Math.min(1,su*12));el.sun.setAttribute("transform","translate("+f(150+su*520)+","+f(372-Math.sin(Math.PI*Math.max(0,su))*300)+")");
-      el.cl.setAttribute("transform","translate("+f(-cam*.1)+",0)");el.cl.setAttribute("opacity",mix(K.cloud,j,t));
-      el.far.setAttribute("transform","translate("+f(-cam*.22)+",0)");el.far.style.color=mix(K.far,j,t);
-      el.mid.setAttribute("transform","translate("+f(-cam*.5)+",0)");el.mid.style.color=mix(K.mid,j,t);
-      el.main.setAttribute("transform","translate("+f(-cam)+",0)");el.glow.setAttribute("transform","translate("+f(-cam)+",0)");
-      el.fore.setAttribute("transform","translate("+f(-cam*1.35)+",0)");el.fore.style.color=mix(K.fore,j,t);
-      var du=u-lastU;lastU=u;phase+=Math.abs(du)*BW/15;
-      var walking=Math.abs(du)>1e-5,bob=walking?-Math.abs(Math.sin(phase))*2.2:0,tr="translate("+WX+","+f(FY+bob)+")";
-      el.who.setAttribute("transform",tr);el.wl.setAttribute("transform",tr);el.wl.setAttribute("opacity",mix(K.lamp,j,t));
-      var ang=walking?Math.sin(phase)*25:0;
-      for(var q=0;q<legs.length;q++){var lg=legs[q];lg.setAttribute("transform","rotate("+f(ang*lg.dataset.d)+" "+lg.dataset.hx+" "+lg.dataset.hy+")")}
-      for(q=0;q<pb.length;q++){var lo=q?PB[q-1]:-9,hi=q<PB.length?PB[q]:99,o=Math.max(0,Math.min(1,(u-lo+.08)/.16))*Math.max(0,Math.min(1,(hi+.08-u)/.16));
-        pb[q].setAttribute("opacity",f(o*100)/100);pl[q].setAttribute("opacity",f(o*100)/100)}}
-    function label(j){if(j===cur&&caps[j].classList.contains("on")&&btns[j].getAttribute("aria-current")==="true")return;cur=j;
-      caps.forEach(function(c,q){c.classList.toggle("on",q===j)});
-      btns.forEach(function(b,q){b.setAttribute("aria-current",q===j?"true":"false");b.classList.toggle("past",q<j)});
-      years.style.setProperty("--p",j/(N-1));prev.disabled=j===0;next.disabled=j===N-1}
-    function restart(node,cls){if(!node)return;node.classList.remove(cls);void pano.offsetWidth;node.classList.add(cls)}
-    function say(t){clearTimeout(sayT);sayEl.textContent=t;sayEl.classList.add("on");sayT=setTimeout(function(){sayEl.classList.remove("on")},3400)}
-    function openDoor(j,quiet){var d=doors[j];if(!d)return;if(d.classList.contains("open"))restart($(".kid g",d),"hopit");d.classList.add("open");
-      if(!quiet)say(doors.every(function(x){return x.classList.contains("open")})?"Three doors. A classroom.":DS[j])}
-    function arrive(j){pano.classList.remove("moving");if(at===j)return;at=j;
-      scM.forEach(function(g,q){g.classList.toggle("here",q===j)});
-      snaps.forEach(function(sn){sn.classList.toggle("on",+sn.dataset.i===j);sn.classList.remove("big")});
-      if(j===1)restart($(".frond",art),"drawn");
-      if(j===3&&!doors.some(function(d){return d.classList.contains("open")}))setTimeout(function(){if(at===3)openDoor(0,true)},700);
-      if(j===7)$(".lamps",art).classList.add("lit")}
-    function frame(now){raf=0;
-      if(anim){var q=Math.min(1,(now-anim.t0)/anim.dur),e=q<.5?4*q*q*q:1-Math.pow(-2*q+2,3)/2;u=anim.from+(anim.to-anim.from)*e;if(q>=1){u=anim.to;anim=null}}
-      render();if(anim)raf=requestAnimationFrame(frame);else{render();arrive(Math.round(u))}}
-    function go(j,user){j=Math.max(0,Math.min(N-1,j));if(user)touch();label(j);
-      if(Math.abs(j-u)<.001){u=j;render();arrive(j);return}
-      at=-1;pano.classList.add("moving");snaps.forEach(function(sn){sn.classList.remove("on","big")});
-      if(still){u=j;lastU=j;render();arrive(j);return}
-      anim={from:u,to:j,t0:performance.now(),dur:Math.min(3600,1500+Math.abs(j-u)*650)};if(!raf)raf=requestAnimationFrame(frame)}
-    function stopAuto(){clearInterval(auto);auto=0}
-    function touch(){pano.classList.add("touched");pano.dataset.touched="1";stopAuto()}
-    function fire(h){touch();restart(h,"poked");var fx=h.dataset.fx,sc=h.closest(".sc"),idx=sc?scL.indexOf(sc):0,main=scM[idx];
-      if(fx.indexOf("door")===0){openDoor(+fx.charAt(4));return}
-      say(h.dataset.say);
-      if(fx==="frond")restart($(".frond",art),"drawn");
-      if(fx==="bell"||fx==="hop")restart($(".bell",main),"go");
-      if(fx==="hop")restart($(".kids",main),"hop");
-      if(fx==="talk"){var bs=$(".bubs",main);bs.classList.add("fast");setTimeout(function(){bs.classList.remove("fast")},3600)}
-      if(fx==="paper")restart($(".paper",main),"go");
-      if(fx==="lamps"){var lm=$(".lamps",art);lm.classList.remove("lit");setTimeout(function(){lm.classList.add("lit")},350)}}
-
-    /* drag, swipe, wheel, keys */
-    var down=null,dragged=false,wheelT=0;
-    pano.addEventListener("pointerdown",function(e){if(e.button||e.target.closest(".w-nav,.snap"))return;down={x:e.clientX,y:e.clientY,u:u,id:e.pointerId};dragged=false});
-    pano.addEventListener("pointermove",function(e){if(!down)return;var dx=e.clientX-down.x,dy=e.clientY-down.y;
-      if(!dragged){if(Math.abs(dx)<8||Math.abs(dx)<Math.abs(dy))return;dragged=true;touch();anim=null;at=-1;pano.classList.add("drag","moving");snaps.forEach(function(sn){sn.classList.remove("on","big")});try{pano.setPointerCapture(down.id)}catch(_){}}
-      u=Math.max(0,Math.min(N-1,down.u-dx/pano.clientWidth*1.1));render();label(Math.round(u))});
-    function up(e){if(!down)return;var d=down;down=null;pano.classList.remove("drag");if(!dragged)return;
-      var dx=(e.clientX||d.x)-d.x,tgt=Math.round(u+(Math.abs(u-d.u)>.12?(dx<0?.32:-.32):0));go(tgt,true)}
-    pano.addEventListener("pointerup",up);pano.addEventListener("pointercancel",up);
-    pano.addEventListener("click",function(e){if(dragged){dragged=false;e.preventDefault();return}
-      var sn=e.target.closest(".snap");if(sn){touch();sn.classList.toggle("big");return}
-      snaps.forEach(function(x){x.classList.remove("big")});
-      var h=e.target.closest(".hot");if(h)fire(h)});
-    pano.addEventListener("keydown",function(e){var h=e.target.closest&&e.target.closest(".hot");
-      if(h&&(e.key==="Enter"||e.key===" ")){e.preventDefault();fire(h);return}
-      if(e.key==="ArrowRight"){e.preventDefault();go(cur+1,true)}if(e.key==="ArrowLeft"){e.preventDefault();go(cur-1,true)}});
-    pano.addEventListener("wheel",function(e){if(Math.abs(e.deltaX)<=Math.abs(e.deltaY)*1.2)return;e.preventDefault();touch();anim=null;at=-1;
-      u=Math.max(0,Math.min(N-1,u+e.deltaX/1100));render();label(Math.round(u));clearTimeout(wheelT);wheelT=setTimeout(function(){go(Math.round(u),true)},160)},{passive:false});
-    prev.addEventListener("click",function(){go(cur-1,true)});next.addEventListener("click",function(){go(cur+1,true)});
-    btns.forEach(function(b,j){b.setAttribute("aria-label",$("span",b).textContent);b.addEventListener("click",function(){go(j,true)})});
-    render();label(0);arrive(0);
-    if(!still&&IO)new IntersectionObserver(function(es){if(es[0].isIntersecting){if(!auto&&!pano.dataset.touched)auto=setInterval(function(){if(cur<N-1)go(cur+1);else stopAuto()},5600)}else stopAuto()},{threshold:.55}).observe(pano);
+    var reel=$("#reel");if(!reel)return;
+    var items=$$(".print",reel),caps=$$(".cap",$("#caps")),years=$("#years"),btns=$$("button",years),prev=$("#w-prev"),next=$("#w-next"),N=items.length,cur=-1,lock=false,idle=0,tick=0;
+    function left(i){var it=items[i];return it.offsetLeft+it.offsetWidth/2-reel.clientWidth/2}
+    function nearest(){var c=reel.scrollLeft+reel.clientWidth/2,b=0,bd=1e9;items.forEach(function(it,j){var d=Math.abs(it.offsetLeft+it.offsetWidth/2-c);if(d<bd){bd=d;b=j}});return b}
+    function mark(i){if(i===cur)return;cur=i;
+      items.forEach(function(it,j){it.classList.toggle("on",j===i)});
+      caps.forEach(function(c,j){c.classList.toggle("on",j===i)});
+      btns.forEach(function(b,j){b.setAttribute("aria-current",j===i?"true":"false");b.classList.toggle("past",j<i)});
+      years.style.setProperty("--p",i/(N-1));prev.disabled=i===0;next.disabled=i===N-1}
+    function go(i,jump){i=Math.max(0,Math.min(N-1,i));lock=true;mark(i);reel.scrollTo({left:left(i),behavior:still||jump?"auto":"smooth"})}
+    reel.addEventListener("scroll",function(){clearTimeout(idle);idle=setTimeout(function(){lock=false;mark(nearest())},150);
+      if(lock||tick)return;tick=1;requestAnimationFrame(function(){tick=0;if(!lock)mark(nearest())})},{passive:true});
+    prev.addEventListener("click",function(){go(cur-1)});next.addEventListener("click",function(){go(cur+1)});
+    btns.forEach(function(b,j){b.setAttribute("aria-label",$("span",b).textContent);b.addEventListener("click",function(){go(j)})});
+    reel.addEventListener("keydown",function(e){if(e.key==="ArrowRight"){e.preventDefault();go(cur+1)}if(e.key==="ArrowLeft"){e.preventDefault();go(cur-1)}});
+    /* drag with a mouse; touch and trackpads scroll natively */
+    var down=null,moved=false;
+    reel.addEventListener("pointerdown",function(e){if(e.pointerType!=="mouse"||e.button)return;down={x:e.clientX,s:reel.scrollLeft,id:e.pointerId};moved=false});
+    reel.addEventListener("pointermove",function(e){if(!down)return;var dx=e.clientX-down.x;
+      if(!moved){if(Math.abs(dx)<6)return;moved=true;lock=false;reel.classList.add("drag");try{reel.setPointerCapture(down.id)}catch(_){}}
+      reel.scrollLeft=down.s-dx});
+    function up(e){if(!down)return;var d=down;down=null;if(!moved)return;var i=nearest(),dx=e.clientX-d.x;
+      if(i===cur&&Math.abs(dx)>50)i=cur+(dx<0?1:-1);
+      var from=reel.scrollLeft;reel.classList.remove("drag");reel.scrollLeft=from;go(i)}
+    reel.addEventListener("pointerup",up);reel.addEventListener("pointercancel",up);
+    reel.addEventListener("click",function(e){if(moved){moved=false;return}var p=e.target.closest(".print");if(p){var j=items.indexOf(p);if(j!==cur)go(j)}});
+    window.addEventListener("resize",function(){if(cur>=0)go(cur,true)});
+    mark(0);
   })();
 
   /* listen: 25,371 people, 179 lamps */
